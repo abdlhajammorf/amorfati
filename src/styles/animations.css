@@ -1,0 +1,10 @@
+.grain{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.09;background:url(../assets/textures/grain.svg)}
+.marquee{animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.spin{animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.glitch:hover{animation:gl .3s steps(2) 1}@keyframes gl{25%{text-shadow:6px 0 #858585,-6px 0 #fff;translate:-4px 0}75%{clip-path:inset(20% 0 30% 0);translate:4px 0}}
+.chroma{filter:url(#chroma)}
+.fade{animation:fade .4s}@keyframes fade{from{opacity:0}}
+.cursor{position:fixed;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:100;opacity:0;transition:scale .2s}
+.cursor.big{scale:3}
+dialog .cursor{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
