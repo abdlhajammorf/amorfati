@@ -10,8 +10,8 @@ export default function Hero(){
     </div>
     <div className="absolute inset-0 bg-black/30"/>
     <div className="absolute inset-x-0 bottom-0 px-5 md:px-10 pb-6">
-      <h1 data-split className="display text-[clamp(3.5rem,10vw,10rem)] ml-[4vw]">Run hard.<br/>Stay raw.</h1>
-      <Wordmark className="w-[112%] -ml-[6%] -my-[2vw] mix-blend-screen"/>
+      <h1 data-split className="display text-[clamp(3rem,min(10vw,15svh),9rem)]">Run hard.<br/>Stay raw.</h1>
+      <Wordmark className="w-full max-w-[100svh] mix-blend-screen"/>
       <div className="flex flex-wrap justify-between gap-3 text-sm pt-3">
         <p>Running collective / {site.city}</p><p className="glitch-font">{site.slogan}</p>
         <a className="link" href={site.instagram} target="_blank" rel="noreferrer">{site.handle}</a>
